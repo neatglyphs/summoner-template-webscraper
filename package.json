@@ -1,0 +1,20 @@
+{
+  "name": "summoner-template-webscraper",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "cheerio": "^1.1.2",
+    "dotenv": "^17.2.3",
+    "fs-extra": "^11.3.3",
+    "puppeteer": "^24.35.0"
+  }
+}
